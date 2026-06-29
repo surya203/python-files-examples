@@ -1,0 +1,5 @@
+2026-01-07 | Student: Alice | Status: Present
+2026-01-07 | Student: Bob | Status: Absent
+2026-01-07 | Student: Charlie | Status: Present
+2026-01-08 | Student: Alice | Status: Present
+2026-01-08 | Student: Bob | Status: Present
